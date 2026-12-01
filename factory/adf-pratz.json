@@ -1,0 +1,16 @@
+{
+	"name": "adf-pratz",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "43728cd0-bc10-4369-915c-6fc767a62573",
+		"tenantId": "6f161d77-c230-4447-9630-0a26073d040a"
+	}
+}
