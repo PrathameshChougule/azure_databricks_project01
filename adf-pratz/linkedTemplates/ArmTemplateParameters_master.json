@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-pratz"
+		},
+		"linkedserviceDL_accountKey": {
+			"value": ""
+		},
+		"linked_git_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com"
+		},
+		"linkedserviceDL_properties_typeProperties_url": {
+			"value": "https://storagedatafactorypratz.dfs.core.windows.net/"
+		},
+		"ManTrigger_properties_typeProperties_scope": {
+			"value": "/subscriptions/45e10a66-ef78-4889-800c-0a96039f6a60/resourceGroups/RG_adf_practice/providers/Microsoft.Storage/storageAccounts/storagedatafactorypratz"
+		},
+		"managerTrigger_properties_typeProperties_scope": {
+			"value": "/subscriptions/45e10a66-ef78-4889-800c-0a96039f6a60/resourceGroups/RG_adf_practice/providers/Microsoft.Storage/storageAccounts/storagedatafactorypratz"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
