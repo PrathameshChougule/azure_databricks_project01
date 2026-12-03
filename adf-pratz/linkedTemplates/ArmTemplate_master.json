@@ -7,15 +7,27 @@
 			"metadata": "Data Factory name",
 			"defaultValue": "adf-pratz"
 		},
-		"linkedserviceDL_accountKey": {
+		"azure_sql_db_password": {
 			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'linkedserviceDL'"
+			"metadata": "Secure string for 'password' of 'azure_sql_db'"
 		},
-		"linked_git_properties_typeProperties_url": {
+		"datalake_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'datalake'"
+		},
+		"azure_sql_db_properties_typeProperties_server": {
 			"type": "string",
-			"defaultValue": "https://raw.githubusercontent.com"
+			"defaultValue": "sqlserverpratz.database.windows.net"
 		},
-		"linkedserviceDL_properties_typeProperties_url": {
+		"azure_sql_db_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "azuredbpratz"
+		},
+		"azure_sql_db_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "adminpratz"
+		},
+		"datalake_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storagedatafactorypratz.dfs.core.windows.net/"
 		},
@@ -54,14 +66,23 @@
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
 					},
-					"linkedserviceDL_accountKey": {
-						"value": "[parameters('linkedserviceDL_accountKey')]"
+					"azure_sql_db_password": {
+						"value": "[parameters('azure_sql_db_password')]"
 					},
-					"linked_git_properties_typeProperties_url": {
-						"value": "[parameters('linked_git_properties_typeProperties_url')]"
+					"datalake_accountKey": {
+						"value": "[parameters('datalake_accountKey')]"
 					},
-					"linkedserviceDL_properties_typeProperties_url": {
-						"value": "[parameters('linkedserviceDL_properties_typeProperties_url')]"
+					"azure_sql_db_properties_typeProperties_server": {
+						"value": "[parameters('azure_sql_db_properties_typeProperties_server')]"
+					},
+					"azure_sql_db_properties_typeProperties_database": {
+						"value": "[parameters('azure_sql_db_properties_typeProperties_database')]"
+					},
+					"azure_sql_db_properties_typeProperties_userName": {
+						"value": "[parameters('azure_sql_db_properties_typeProperties_userName')]"
+					},
+					"datalake_properties_typeProperties_url": {
+						"value": "[parameters('datalake_properties_typeProperties_url')]"
 					},
 					"ManTrigger_properties_typeProperties_scope": {
 						"value": "[parameters('ManTrigger_properties_typeProperties_scope')]"

@@ -5,13 +5,22 @@
 		"factoryName": {
 			"value": "adf-pratz"
 		},
-		"linkedserviceDL_accountKey": {
+		"azure_sql_db_password": {
 			"value": ""
 		},
-		"linked_git_properties_typeProperties_url": {
-			"value": "https://raw.githubusercontent.com"
+		"datalake_accountKey": {
+			"value": ""
 		},
-		"linkedserviceDL_properties_typeProperties_url": {
+		"azure_sql_db_properties_typeProperties_server": {
+			"value": "sqlserverpratz.database.windows.net"
+		},
+		"azure_sql_db_properties_typeProperties_database": {
+			"value": "azuredbpratz"
+		},
+		"azure_sql_db_properties_typeProperties_userName": {
+			"value": "adminpratz"
+		},
+		"datalake_properties_typeProperties_url": {
 			"value": "https://storagedatafactorypratz.dfs.core.windows.net/"
 		},
 		"ManTrigger_properties_typeProperties_scope": {
